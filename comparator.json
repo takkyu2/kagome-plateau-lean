@@ -1,0 +1,21 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Kagome.model_faithfulness",
+    "Kagome.crystal_structure",
+    "Kagome.saturation_field",
+    "Kagome.uniform_plateau",
+    "Kagome.heisenberg_plateau",
+    "Kagome.neutral_spectrum",
+    "Kagome.plateau_width",
+    "Kagome.full_interior",
+    "Kagome.zero_susceptibility",
+    "Kagome.local_phases"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

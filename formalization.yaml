@@ -1,0 +1,249 @@
+{
+  "version": "v0.4",
+  "project": {
+    "name": "Exact 7/9 Magnetization Plateau and Full Spectral Gap in the Spin-1/2 Kagome Heisenberg and XXZ Antiferromagnets",
+    "description": "Proving a spectral gap in an interacting two-dimensional frustrated quantum antiferromagnet is a central challenge in quantum many-body theory. We consider the spin-1/2 kagome XXZ antiferromagnet in a longitudinal magnetic field, H_L(Δ, h) = ∑_{⟨i,j⟩} (S_i^x S_j^x + S_i^y S_j^y + Δ S_i^z S_j^z) − h ∑_i S_i^z, across all exchange anisotropies Δ > −1/2, including the isotropic Heisenberg point Δ = 1 (saturation field h_s(1) = 3). Flat-band destructive interference localizes single down-spins onto elementary hexagons, producing three translation-related √3 × √3 magnon-crystal product states Ω₀, Ω₁, Ω₂ at magnetization m = 7/9 immediately below saturation h_s(Δ) = 1 + 2Δ. Although these product states have long been known to be exact ground states within the fixed-m = 7/9 sector, proving ground-space completeness on periodic tori, a strictly positive plateau width, and a volume-independent spectral gap to all excitations (including magnetization-conserving neutral modes) had remained open. Here we give a self-contained analytical proof on every compatible periodic torus of side L = 3(n + 3) (n ∈ ℕ, V = 3L² spins): an incompressible m = 7/9 magnetization plateau of strictly positive thermodynamic width w(Δ) ∈ (0, 2 − √2] opens immediately below h_s(Δ), and throughout the entire open plateau interior 0 < h_s(Δ) − h < w(Δ) the exact ground space is eventually the three-dimensional span C_L = span_ℂ{Ω₀, Ω₁, Ω₂}, the zero-temperature susceptibility vanishes (∂_h m = 0), and the full spectral gap on C_L^⊥ remains uniformly bounded away from zero on every compact subinterval. The proof combines an exact toroidal winding-elimination theorem, a local close-packing defect inequality, a patch-projection overlap estimate handling the nonzero finite-volume overlaps of Ω₀, Ω₁, Ω₂, and a diagonal-measurement seam-folding argument showing w_L(Δ) → w(Δ) down to a single added magnon. We also determine the exact near-saturation gap γ_L = min(h_s − h, z_L) in terms of a field-independent neutral minimum z_L ∈ [γ_n(Δ), 1/2], establish a uniform pure-phase local commutator gap at every fixed interior field for sufficiently large volumes, and show that all local observables in any coherent crystal superposition obey a single classical three-phase mixture law. All ten main theorems are proved from first principles in Lean 4.36.0 and independently verified by both Lean's default kernel and con-ron.",
+    "authors": [
+      {
+        "name": "Kou Misaki",
+        "github": "takkyu2",
+        "orcid": "0009-0002-7439-7066"
+      }
+    ],
+    "responsible_maintainers": [
+      "Kou Misaki"
+    ],
+    "license": "Apache-2.0"
+  },
+  "repository": {
+    "role": "substantive-development"
+  },
+  "sources": [
+    {
+      "title": "Exact 7/9 Magnetization Plateau and Full Spectral Gap in the Spin-1/2 Kagome Heisenberg and XXZ Antiferromagnets",
+      "authors": [
+        {
+          "name": "Kou Misaki",
+          "github": "takkyu2",
+          "orcid": "0009-0002-7439-7066"
+        }
+      ],
+      "type": "original-proof",
+      "relationship": "other",
+      "note": "Original proof of the 7/9 magnetization plateau, threefold-degenerate crystal ground space, full spectral gap (including neutral excitations), thermodynamic width convergence, vanishing susceptibility, and local phase-mixture bounds for the spin-1/2 kagome XXZ antiferromagnet. The argument combines a symmetric-tensor cycle expansion, periodic winding elimination, integral-matrix spectral bounds for finite tori, multiscale local packing and patch-projection angle estimates, and a seam-measurement site permutation for one-sided width convergence. The complete mathematical roadmap is documented in docs/Proof.md."
+    },
+    {
+      "title": "Exact low-temperature behavior of kagomé antiferromagnet at high fields",
+      "authors": [
+        "M. E. Zhitomirsky",
+        "Hirokazu Tsunetsugu"
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://arxiv.org/abs/cond-mat/0405578",
+      "location": "Page 2, Figure 1 and accompanying text",
+      "note": "Background reference for localized hexagon magnons, maximal independent filling at density 1/9, and the three translational crystal sublattices on the kagome lattice. No theorem from the paper is assumed."
+    },
+    {
+      "title": "Numerical study of magnetization plateaux in the spin-1/2 kagome Heisenberg antiferromagnet",
+      "authors": [
+        "Sylvain Capponi",
+        "Oleg Derzhko",
+        "Andreas Honecker",
+        "Andreas M. Läuchli",
+        "Johannes Richter"
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://arxiv.org/abs/1307.0975",
+      "location": "Section II, equations (2)–(4) and the paragraph below",
+      "note": "Background reference for the exact localized-magnon product states at magnetization 7/9 and the conjectured excitation gap at the isotropic point. No spectral bound or numerical estimate from the paper is assumed."
+    },
+    {
+      "title": "Bose-Hubbard model on two-dimensional line graphs",
+      "authors": [
+        "Johannes Motruk",
+        "Andreas Mielke"
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://arxiv.org/abs/1112.0131",
+      "location": "Proposition 3",
+      "note": "Background reference for planar cycle-set expansions on two-dimensional line graphs. The formalization proves its own tree-based symmetric-tensor expansion directly and treats noncontractible winding on periodic tori without assuming any result from the paper."
+    }
+  ],
+  "related_formalizations": [],
+  "classification": {
+    "arxiv": [
+      "cond-mat.str-el",
+      "math-ph"
+    ],
+    "msc2020": [
+      "82B10",
+      "82B20"
+    ]
+  },
+  "automation": {
+    "methods": [
+      {
+        "method": "agent",
+        "framework": "OpenAI Codex",
+        "tool_setup": "OpenAI Codex with Lean 4.36.0 and Mathlib v4.36.0. The agent designed and implemented the formal proofs, verification scripts, and documentation.",
+        "prompting_notes": "The author supplied the physical model, target statements, analytical proof ingredients, and verification constraints (zero sorryAx in proofs, standard three axioms only, and two-kernel comparison via Lean and con-ron)."
+      }
+    ]
+  },
+  "status": {
+    "scope": "All ten target theorems in Solution.lean and their complete proof dependency closure are finished, with no proof module importing Challenge.lean. Each of the ten independent theorem declarations in Challenge.lean contains one intentional sorry placeholder; these ten placeholders are excluded from the proof sorry counts.",
+    "sorry_count": 0,
+    "sorry_in_definitions": 0,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "main_results": [
+      {
+        "declaration": "Kagome.model_faithfulness",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kagome.crystal_structure",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kagome.saturation_field",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kagome.uniform_plateau",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kagome.heisenberg_plateau",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kagome.neutral_spectrum",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kagome.plateau_width",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kagome.full_interior",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kagome.zero_susceptibility",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Kagome.local_phases",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      }
+    ]
+  },
+  "fidelity": {
+    "divergences": "The Bravais side length is parameterized by L = 3(n + 3) for n ∈ ℕ, exhausting all compatible sizes L ≥ 9 divisible by three. For distinct crystal colors on a finite torus, the alternating product states have a strictly nonzero inner product of modulus at most 2^(−L²/3), while exact finite-volume orthogonality holds for the symmetrically orthonormalized covariant basis of the same three-dimensional span. The explicit near-saturation interval holds for every compatible volume (including L = 9), whereas the full-interior spectral gap holds uniformly on every compact subinterval of (0, w) for all sufficiently large compatible tori. For thermodynamic response, the zero-temperature ground-state energy density limit is taken at fixed anisotropy Δ and fixed field h before differentiating with respect to h. The formalization makes no assertion about incompatible torus sizes, the exact numerical value of the plateau width w, a positive gap or susceptibility at the plateau endpoints, or infinite-volume GNS or momentum-resolved spectral classifications."
+  },
+  "review": {
+    "status": "self-assessed",
+    "notes": "Verified locally on macOS via scripts/verify.sh (a single clean two-worker build with full declaration and axiom audits) and scripts/compare.sh (Lake Comparator with both the Lean default kernel and con-ron --jobs=2 --verified), with both kernels accepting all ten comparison targets. These checks are a local self-assessment and do not constitute independent peer review."
+  },
+  "alignment": {
+    "targets": [
+      "Kagome.model_faithfulness",
+      "Kagome.crystal_structure",
+      "Kagome.saturation_field",
+      "Kagome.uniform_plateau",
+      "Kagome.heisenberg_plateau",
+      "Kagome.neutral_spectrum",
+      "Kagome.plateau_width",
+      "Kagome.full_interior",
+      "Kagome.zero_susceptibility",
+      "Kagome.local_phases"
+    ]
+  }
+}

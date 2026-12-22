@@ -1,0 +1,59 @@
+Local verification on 2026-12-22 UTC, macOS 27.2.1 (26B131) arm64
+Lean 4.36.0 and Mathlib v4.36.0, Python 3.12.3
+
+./scripts/compare.sh    exit 0
+WARNING: Sandbox disabled, this run is not trustworthy.
+Lake's internal sandbox was disabled on macOS. The script used sandbox-exec.
+con-ron: accepted 39183 declarations (--verified)
+con-ron kernel accepts the solution
+Lean default kernel accepts the solution
+Your solution is okay!
+Elapsed 459.16 seconds, maximum RSS 4824039424 bytes
+
+VERIFY_JOBS=2 ./scripts/verify.sh    exit 0
+One build pass, at most 2 workers, one Lean thread each
+Building 17 modules, longest chain 13.
+Challenge.lean:283:8: warning: declaration uses `sorry`
+Challenge.lean:284:8: warning: declaration uses `sorry`
+Challenge.lean:285:8: warning: declaration uses `sorry`
+Challenge.lean:286:8: warning: declaration uses `sorry`
+Challenge.lean:287:8: warning: declaration uses `sorry`
+Challenge.lean:288:8: warning: declaration uses `sorry`
+Challenge.lean:289:8: warning: declaration uses `sorry`
+Challenge.lean:290:8: warning: declaration uses `sorry`
+Challenge.lean:291:8: warning: declaration uses `sorry`
+Challenge.lean:292:8: warning: declaration uses `sorry`
+'Kagome.model_faithfulness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kagome.crystal_structure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kagome.saturation_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kagome.uniform_plateau' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kagome.heisenberg_plateau' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kagome.neutral_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kagome.plateau_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kagome.full_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kagome.zero_susceptibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kagome.local_phases' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked 12 solution and 10 restated theorems.
+Interface checked all 43 kernel declarations, including 3 theorems and 37 definitions.
+Checked module inventory for all 16 solution modules.
+Solution checked all 2690 kernel declarations, including 2138 theorems and 487 definitions.
+Challenge model checked all 89 kernel declarations, including 19 theorems and 70 definitions.
+10 independent statement placeholders, outside the solution.
+The two copies of the complete model and goals match.
+comparator.json declarations and dependencies match for 10 targets
+All local Lean checks passed in 352.1 seconds.
+Elapsed 352.84 seconds, maximum RSS 3374153728 bytes
+
+Source identity by SHA-256
+19 Lean files total (14,430 physical lines; longest: Kagome/Cycles.lean, 1,510 lines).
+Challenge.lean has 294 lines (17,906 bytes) and matches Kagome/Model.lean verbatim in model definitions.
+
+Repository: 35 files, 712830 bytes
+Lean files: 19
+Verification inputs: 33
+lean-sha256        4cf7eb1a9932abc1baaff3b8b865eda5269541cb45a1766caef44c26bf199cb5
+inputs-sha256      2c0c72681af69ca21c28d35917adabd5e3d0bd0727e171aa531e4ea1ca4ac8da
+repository-sha256  03f983c3bd11177813c55c151a3a0f69c7105c7f7993ab91ee5e51a4c5e75424
+
+To avoid a circular hash, repository-sha256 substitutes zeros for its own 64 hex digits in both reports.
+Run python3 -B scripts/check.py --manifest to reproduce these checksums.
