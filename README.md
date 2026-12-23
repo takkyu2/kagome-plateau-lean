@@ -1,4 +1,4 @@
-# Exact 7/9 Magnetization Plateau and Full Spectral Gap in the Spin-1/2 Kagome Heisenberg and XXZ Antiferromagnets
+# The 7/9 Magnetization Plateau and Full Spectral Gap in the Spin-1/2 Kagome Heisenberg and XXZ Antiferromagnets
 
 This standalone Lean 4.36.0 / Mathlib v4.36.0 formalization proves ten closed
 theorems establishing an incompressible $m = 7/9$ magnetization plateau, the
@@ -146,7 +146,7 @@ ground-space and spectral-gap assertions.
 | [`NeutralSpectrum`](Challenge.lean#L227) | [`neutral_spectrum`](Solution.lean#L112) | Existence of a field-independent neutral eigenstate realizing the minimum neutral excitation energy $z_L \in [\gamma_{\mathrm{n}}, 1/2]$ and the exact full gap $\gamma_L = \min(\mu, z_L)$ for $0 < \mu \le w_L / 2$. |
 | [`PlateauWidth`](Challenge.lean#L237) | [`plateau_width`](Solution.lean#L115) | Identification of the finite and thermodynamic agreement sets as $[0, w_L]$ and $[0, w]$, convergence $w_L \to w$ with explicit one-sided finite-size control, and an actual level crossing with a sector $k > q$ at $\mu = w_L$. |
 | [`FullInterior`](Challenge.lean#L251) | [`full_interior`](Solution.lean#L123) | Full gap on $(0, w_L)$ at fixed volume, eventual exact crystal ground space and $\liminf$ gap bound throughout $(0, w)$, and uniform positive gap bounds on every compact subinterval $[a, b] \subset (0, w)$. |
-| [`ZeroSusceptibility`](Challenge.lean#L262) | [`zero_susceptibility`](Solution.lean#L140) | Existence and exact piecewise formula of the limiting energy density $e(\Delta, h)$ at every field, differentiability with response $7/9$ and zero susceptibility on $(0, w)$, and magnetization convergence for every sequence of normalized ground states. |
+| [`ZeroSusceptibility`](Challenge.lean#L262) | [`zero_susceptibility`](Solution.lean#L140) | Existence of the limiting energy density $e(\Delta, h)$ at every field, exact values at and above saturation and on the closed plateau $[0, w]$, a strict upper bound by the crystal energy line below the plateau ($h < h_s - w$), differentiability with magnetization $7/9$ and zero susceptibility on $(0, w)$, and magnetization convergence along every sequence of normalized ground states. |
 | [`LocalPhases`](Challenge.lean#L274) | [`local_phases`](Solution.lean#L144) | Eventual uniform local commutator gap around each pure crystal phase and a common three-component classical mixture approximating all local contractions uniformly in the ground space. |
 
 See [docs/Proof.md](docs/Proof.md) for a self-contained mathematical guide

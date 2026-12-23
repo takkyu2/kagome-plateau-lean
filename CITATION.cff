@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this Lean 4 formalization, please cite it using these metadata."
-title: "Exact 7/9 Magnetization Plateau and Full Spectral Gap in the Spin-1/2 Kagome Heisenberg and XXZ Antiferromagnets (Lean 4 Formalization)"
+title: "The 7/9 Magnetization Plateau and Full Spectral Gap in the Spin-1/2 Kagome Heisenberg and XXZ Antiferromagnets (Lean 4 Formalization)"
 type: software
 authors:
   - family-names: Misaki

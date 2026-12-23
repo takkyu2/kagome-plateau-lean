@@ -159,12 +159,12 @@ documentation links and source line anchors were verified to resolve.
 ## Identifying the checked files
 
 ```text
-Repository: 35 files, 712830 bytes
+Repository: 35 files, 713022 bytes
 Lean files: 19
 Verification inputs: 33
 lean-sha256        4cf7eb1a9932abc1baaff3b8b865eda5269541cb45a1766caef44c26bf199cb5
-inputs-sha256      2c0c72681af69ca21c28d35917adabd5e3d0bd0727e171aa531e4ea1ca4ac8da
-repository-sha256  03f983c3bd11177813c55c151a3a0f69c7105c7f7993ab91ee5e51a4c5e75424
+inputs-sha256      cb5bb8c9096fb8ff71b68309ecff4e6b8c3508c236f5f1eec1dbf1a73d65d889
+repository-sha256  62183a2656ea699837c296590db2e16d3feac3c320ac0608354fffdf34b124b8
 ```
 
 The [manifest routine](../scripts/check.py#L235) sorts relative paths in
@@ -183,13 +183,13 @@ LF newline, and each reported digest is the SHA-256 of the concatenated rows.
   those two records are replaced by 64 zeros during this calculation only; the
   reported byte count uses the actual file sizes.
 
-The initial commit also carries a `Source-Manifest-SHA256` trailer recording
+The release commit also carries a `Source-Manifest-SHA256` trailer recording
 the raw byte-for-byte digest of all 35 release files (including both reports
 without zero-substitution). On a clean checkout, the commands below print the
 recorded trailer and recompute it:
 
 ```sh
-git log --max-parents=0 --format='%(trailers:key=Source-Manifest-SHA256,valueonly)'
+git log -1 --format='%(trailers:key=Source-Manifest-SHA256,valueonly)'
 python3 -B - <<'PY'
 import sys
 sys.path.insert(0, "scripts")
